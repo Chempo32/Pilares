@@ -1,0 +1,327 @@
+/* Estilos generales */
+body {
+    background-color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Títulos */
+h1 {
+    text-align: center;
+    color: brown;
+    font-family: "Mynerve", cursive;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.subtitulos {
+    margin-left: 20px;
+    font-size: 35px;
+    color: #BE463E;
+}
+
+
+/* Barra de Busquedas */
+
+.barrabusqueda {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* separa el input de los iconos */
+    margin: 20px;
+}
+
+.barrabusqueda input {
+    flex: 1; /* ocupa todo el espacio posible */
+    padding: 10px;
+    font-size: 16px;
+}
+
+.iconos-busqueda {
+    display: flex; /* pone los iconos en línea */
+    gap: 15px;     /* espacio entre iconos */
+}
+
+.iconos-busqueda .icono {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+}
+
+
+
+/*Menú*/
+.menu {
+    background-color: #BF8A77;
+    text-align: center;
+    padding: 10px 0;
+}
+
+.menu a {
+    text-decoration: none;
+    font-size: 20px;
+    margin: 0 20px;
+    color: white;
+    display: inline-block;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.menu a:hover {
+    color: #BE463E; /* color dorado al pasar el mouse */
+    transform: scale(1.1); /* efecto de zoom */
+}
+
+/* Texto de Imagen Principal*/
+
+.banner {
+  position: relative;
+  width: 100%;
+  max-height: 400px; /* ajusta según el tamaño de tu imagen */
+  overflow: hidden;
+}
+
+.banner img {
+  width: 100%;
+  display: block;
+}
+
+.texto-banner {
+  position: absolute;
+  top: 50%;   /* centro vertical */
+  left: 50%;  /* centro horizontal */
+  transform: translate(-50%, -50%); /* centra exactamente */
+  color: white;
+  text-align: center;
+  font-size: 30px;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+
+
+/* Contenedor principal (texto e imagen)*/
+.contenedor {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin: 20px;
+}
+
+.texto {
+    width: 60%;
+    text-align: left;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+    padding-right: 20px;
+}
+
+#esperar {
+    text-align: center;
+    font-size: 25px;
+    color: #BE463E;    
+}
+
+/*Scroll Horizontal (Recomendaciones y Libros)*/
+
+.scroll-container {
+    display: flex;
+    overflow-x: auto;
+    padding: 10px;
+    gap: 15px; /* Espacio entre libros */
+    scroll-behavior: smooth;
+}
+
+.scroll-item {
+    flex: 0 0 auto;
+    width: 200px;
+    border-radius: 8px;
+    background-color: #f5f5f5; /* Fondo de cada libro */
+}
+
+.scroll-item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px 8px 0 0;
+}
+
+.info-libro {
+    padding: 10px 5px;
+    text-align: center;
+}
+
+.info-libro h3 {
+    font-size: 18px;
+    margin: 5px 0;
+}
+
+.info-libro .autor,
+.info-libro .precio {
+    font-size: 14px;
+    margin: 2px 0;
+}
+.precio{
+
+color: darkgoldenrod;
+}
+
+.btn-comprar {
+    background-color: #B12B2B; /* Cambia a tu color */
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    margin-top: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-comprar:hover {
+    background-color: gray; /* Color al pasar el mouse */
+}
+
+
+/* Imágenes */
+.librosInfinito {
+    width: 100%;
+    height: auto;
+    max-height: 450px;
+    display: block;
+}
+
+.libreria {
+    width: 30%;
+    height: auto;
+    align-self: center;
+}
+
+/*Footer*/
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+
+.contenedorF{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer{
+    background-color: #BF8A77;
+    padding: 80px 0;
+}
+
+.footer-row{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.footer-link{
+    width: 30%; 
+    padding: 0 15px;
+    margin-bottom: 20px;
+}
+
+.footer-link h4{
+    font-size: 20px;
+    color: white;
+    margin-bottom: 20px;
+    border-bottom: 2px solid white;
+    padding-bottom: 5px;
+}
+
+.footer-link ul li{
+    font-size: 16px;
+    color: white;
+    margin-bottom: 10px;
+}
+
+/* Links del footer con hover */
+.footer-link ul li a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-link ul li a:hover {
+    color: #B12B2B;
+}
+
+/*Iconos Footer*/
+
+.footer-icono {
+    width: 20px;       /* tamaño del icono */
+    height: 20px;      /* tamaño del icono */
+    margin-right: 8px; /* separación entre el icono y el texto */
+    vertical-align: middle; /* centra el icono con el texto */
+}
+
+.redes {
+    margin-top: 15px;       /* separa los iconos del último li */
+    display: flex;           /* pone los iconos en línea */
+    gap: 10px;               /* espacio entre cada icono */
+}
+
+.redes-icono {
+    width: 25px;
+    height: 25px;
+}
+
+/* Segundo buscador en Suscribirse */
+.suscribirse-input {
+    width: 70%;        
+    padding: 10px;    
+    font-size: 16px;  
+    border: 1px solid #ccc; /* Borde simple */
+    border-radius: 5px 0 0 5px; /* Bordes redondeados solo izquierda */
+    outline: none;
+}
+
+.suscribirse-boton {
+    padding: 10px 20px; 
+    font-size: 16px;
+    border: none;
+    border-radius: 0 5px 5px 0; /* Bordes redondeados solo derecha */
+    background-color: #B12B2B;
+    color: white;
+    cursor: pointer;
+}
+
+.suscribirse-boton:hover {
+    opacity: 0.9;  
+}
+
+.reservado{
+    
+    text-align: center;
+    padding: 20px;
+    font-size: 20px;
+    color: white;
+}
+
+
+/* Responsivo */
+@media (max-width: 900px) {
+    .contenedor {
+        flex-direction: column;
+    }
+
+    .texto, .libreria {
+        width: 100%;
+        padding: 0;
+        text-align: center;
+    }
+
+    .menu a {
+        margin: 5px;
+    }
+
+    .footer-link {
+        width: 100%;
+    }
+}
+
